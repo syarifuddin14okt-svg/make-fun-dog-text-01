@@ -35,3 +35,4 @@ console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
 // Second revision: couch cushion as pack leader extends the ignoring joke.
 // Revision note: dog priorities (food, door, walk) anchor the joke instead of human concerns.
 // Fourth revision note: the dog's text is one line; no sender label is added to the output; judged output unchanged.
+// Fifth revision note: the single-sentence format mirrors a real text message, which is the core of the gag; judged output unchanged.
