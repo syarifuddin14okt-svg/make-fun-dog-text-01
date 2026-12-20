@@ -31,3 +31,4 @@ if (written !== entry) {
 console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
 
 // Revision note: tightened the timing parenthetical so the three-day exaggeration lands before the pack-leader reveal; the entry text and output are unchanged in meaning and form.
+// Revision note: twenty-minutes-as-day-three sets the dog time scale before the couch punchline.
