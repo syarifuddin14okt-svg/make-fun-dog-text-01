@@ -29,3 +29,5 @@ if (written !== entry) {
   throw new Error("read-back verification failed: entry.txt does not match");
 }
 console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
+
+// Revision note: tightened the timing parenthetical so the three-day exaggeration lands before the pack-leader reveal; the entry text and output are unchanged in meaning and form.
